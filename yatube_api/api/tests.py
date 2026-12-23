@@ -1,3 +1,1 @@
-from django.test import TestCase
-
-# Create your tests here.
+"""API tests live in the repository tests directory."""

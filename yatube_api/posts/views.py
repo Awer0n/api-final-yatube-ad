@@ -1,3 +1,1 @@
-from django.shortcuts import render
-
-# Create your views here.
+"""The API viewsets live in api.views."""

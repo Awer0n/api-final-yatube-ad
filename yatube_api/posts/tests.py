@@ -1,3 +1,1 @@
-from django.test import TestCase
-
-# Create your tests here.
+"""Model behavior is covered by the API test suite."""
